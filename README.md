@@ -1,4 +1,4 @@
-# Au Ajuda - Conectando sem Barreiras
+# Au Ajuda - Continue Criando Acessibilidade
 
 O **Au Ajuda** é uma aplicação web interativa de navegação interna e acessibilidade, desenvolvida especificamente para orientar visitantes, alunos e funcionários pelas dependências do **Senac Londrina Centro**. O projeto atua como um mapa virtual inteligente e inclusivo, facilitando a localização de salas, laboratórios, auditórios e andares de forma autónoma.
 
