@@ -1,10 +1,12 @@
 # 1) Compila o TypeScript, para o script.js nunca ficar desatualizado
 FROM node:22-slim AS build
 WORKDIR /app
-COPY . .
-RUN SITE=$(dirname "$(find /app -name index.html -not -path '*/node_modules/*' | head -n 1)") && \
-    npx -y -p typescript@7.0.2 tsc -p "$SITE/tsconfig.json" && \
-    rm -rf "$SITE/node_modules" && cp -r "$SITE" /site
+COPY Code/package*.json ./Code/
+RUN npm ci --prefix ./Code
+COPY Code/ ./Code/
+RUN npm run build --prefix ./Code && \
+    rm -rf ./Code/node_modules && \
+    cp -a ./Code /site
 
 # 2) Serve o site com Nginx
 FROM nginx:alpine-slim
