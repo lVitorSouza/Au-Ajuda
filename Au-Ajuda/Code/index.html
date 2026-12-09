@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Au Ajuda - Continue Criando Acessibilidade</title>
+    <link rel="icon" type="image/webp" href="assets/images/logo-au-ajuda.webp">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#content-area" data-i18n="skipLink">Pular para o conteúdo</a>
+    <!-- Camada escura de fundo para o menu mobile -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar" data-i18n-aria="sidebarAria" aria-label="Menu lateral principal">
+            <div class="sidebar-brand">
+                <img src="assets/images/logo-au-ajuda.webp" alt="" class="sidebar-logo">
+                <div>
+                    <p class="brand-name">Au Ajuda</p>
+                    <p data-i18n="slogan">Continue Criando Acessibilidade</p>
+                </div>
+            </div>
+
+            <nav class="side-menu" data-i18n-aria="sideMenuAria" aria-label="Menu lateral">
+                <button type="button" class="side-btn active" data-target="home" data-i18n="navHome">Início</button>
+                <button type="button" class="side-btn" data-target="mapa" data-i18n="navMap">Mapa da Unidade</button>
+                <button type="button" class="side-btn" data-target="terreo" data-i18n="floorTerreo">Térreo</button>
+                <button type="button" class="side-btn" data-target="andar1" data-i18n="floor1">1º Andar</button>
+                <button type="button" class="side-btn" data-target="andar2" data-i18n="floor2">2º Andar</button>
+                <button type="button" class="side-btn" data-target="andar3" data-i18n="floor3">3º Andar</button>
+            </nav>
+        </aside>
+
+        <div class="app-container">
+            <header class="header">
+                <div class="header-top-row">
+                    <div class="logo-area">
+                        <img src="assets/images/logo-au-ajuda.webp" alt="" class="logo">
+                        <div>
+                            <h1>Au Ajuda</h1>
+                            <p class="slogan" data-i18n="slogan">Continue Criando Acessibilidade</p>
+                        </div>
+                    </div>
+
+                    <!-- Botão de menu hambúrguer para celular -->
+                    <button type="button" class="mobile-menu-toggle" id="btn-mobile-menu" aria-controls="sidebar" aria-expanded="false" data-i18n-aria="openMenuAria" aria-label="Abrir menu">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="white" aria-hidden="true">
+                            <path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2z"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="header-controls">
+                    <!-- Seletor de 5 idiomas -->
+                    <div class="language-selector" role="group" data-i18n-aria="langSelectorAria" aria-label="Selecionar idioma">
+                        <button type="button" class="lang-btn active" data-lang="pt-BR" lang="pt-BR" aria-label="Português (Brasil)" title="Português (Brasil)" aria-pressed="true">
+                            <svg class="flag-icon" viewBox="0 0 28 20" aria-hidden="true">
+                                <rect width="28" height="20" rx="2" fill="#009B3A"/>
+                                <polygon points="14,2.5 25,10 14,17.5 3,10" fill="#FEDF00"/>
+                                <circle cx="14" cy="10" r="4.2" fill="#002776"/>
+                                <path d="M10.1 9.2c2.5-.9 5.3-.7 7.8.6" stroke="#FFFFFF" stroke-width="0.9" fill="none"/>
+                            </svg>
+                            <span>PT</span>
+                        </button>
+                        <button type="button" class="lang-btn" data-lang="zh-CN" lang="zh-CN" aria-label="中文 (普通话)" title="中文 (普通话)" aria-pressed="false">
+                            <svg class="flag-icon" viewBox="0 0 28 20" aria-hidden="true">
+                                <rect width="28" height="20" rx="2" fill="#DE2910"/>
+                                <polygon points="5.5,3 6.3,5.4 8.8,5.4 6.8,6.8 7.5,9.2 5.5,7.8 3.5,9.2 4.2,6.8 2.2,5.4 4.7,5.4" fill="#FFDE00"/>
+                                <circle cx="10.8" cy="3.4" r="0.8" fill="#FFDE00"/>
+                                <circle cx="12.2" cy="5.2" r="0.8" fill="#FFDE00"/>
+                                <circle cx="12.2" cy="7.5" r="0.8" fill="#FFDE00"/>
+                                <circle cx="10.6" cy="9.2" r="0.8" fill="#FFDE00"/>
+                            </svg>
+                            <span>中文</span>
+                        </button>
+                        <button type="button" class="lang-btn" data-lang="es" lang="es" aria-label="Español" title="Español" aria-pressed="false">
+                            <svg class="flag-icon" viewBox="0 0 28 20" aria-hidden="true">
+                                <rect width="28" height="20" rx="2" fill="#AA151B"/>
+                                <rect y="5" width="28" height="10" fill="#F1BF00"/>
+                                <rect x="6" y="7" width="3" height="5" rx="0.8" fill="#AA151B"/>
+                            </svg>
+                            <span>ES</span>
+                        </button>
+                        <button type="button" class="lang-btn" data-lang="en" lang="en" aria-label="English" title="English" aria-pressed="false">
+                            <svg class="flag-icon" viewBox="0 0 28 20" aria-hidden="true">
+                                <rect width="28" height="20" rx="2" fill="#B22234"/>
+                                <rect y="2.8" width="28" height="2.2" fill="#FFFFFF"/>
+                                <rect y="7.2" width="28" height="2.2" fill="#FFFFFF"/>
+                                <rect y="11.6" width="28" height="2.2" fill="#FFFFFF"/>
+                                <rect y="16" width="28" height="2.2" fill="#FFFFFF"/>
+                                <rect width="12.5" height="10.8" rx="1" fill="#3C3B6E"/>
+                                <circle cx="3" cy="3" r="0.8" fill="#FFFFFF"/>
+                                <circle cx="6.2" cy="3" r="0.8" fill="#FFFFFF"/>
+                                <circle cx="9.4" cy="3" r="0.8" fill="#FFFFFF"/>
+                                <circle cx="4.6" cy="5.4" r="0.8" fill="#FFFFFF"/>
+                                <circle cx="7.8" cy="5.4" r="0.8" fill="#FFFFFF"/>
+                                <circle cx="3" cy="7.8" r="0.8" fill="#FFFFFF"/>
+                                <circle cx="6.2" cy="7.8" r="0.8" fill="#FFFFFF"/>
+                                <circle cx="9.4" cy="7.8" r="0.8" fill="#FFFFFF"/>
+                            </svg>
+                            <span>EN</span>
+                        </button>
+                        <button type="button" class="lang-btn" data-lang="fr" lang="fr" aria-label="Français" title="Français" aria-pressed="false">
+                            <svg class="flag-icon" viewBox="0 0 28 20" aria-hidden="true">
+                                <rect width="9.4" height="20" rx="2" fill="#002395"/>
+                                <rect x="9.3" width="9.4" height="20" fill="#FFFFFF"/>
+                                <rect x="18.6" width="9.4" height="20" rx="2" fill="#ED2939"/>
+                            </svg>
+                            <span>FR</span>
+                        </button>
+                    </div>
+
+                    <div class="acessibility-controls" role="group" data-i18n-aria="accessibilityAria" aria-label="Controles de acessibilidade">
+                        <button type="button" id="btn-zoom-in" data-i18n-aria="increaseFontAria" aria-label="Aumentar tamanho do texto">A+</button>
+                        <button type="button" id="btn-font-reset" class="font-reset-btn" data-i18n-aria="resetFontAria" aria-label="Redefinir tamanho do texto">100%</button>
+                        <button type="button" id="btn-zoom-out" data-i18n-aria="decreaseFontAria" aria-label="Diminuir tamanho do texto">A-</button>
+                    </div>
+                </div>
+            </header>
+
+            <nav class="main-nav" data-i18n-aria="mainNavAria" aria-label="Navegação principal">
+                <button type="button" class="nav-btn" data-target="mapa" data-i18n="navMap">Mapa da Unidade</button>
+            </nav>
+
+            <main id="content-area" class="content-area" tabindex="-1">
+                <!-- INÍCIO -->
+                <section id="home" class="screen active" data-i18n-aria="homeSectionAria" aria-label="Tela inicial">
+                    <h2 data-i18n="homeTitle">Bem-vindo ao Senac!</h2>
+                    <p data-i18n="homeSubtitle">Toque nos botões acima ou no menu lateral para navegar pela unidade.</p>
+
+                    <div class="info-banner" data-i18n-html="homeTipHtml">
+                        <strong>Dica:</strong> use a navegação por andares para encontrar mais rápido a recepção, os banheiros, as salas e o atendimento.
+                    </div>
+
+                    <div class="syntactic-image-container zoomable-container">
+                        <img src="senac.webp" data-i18n-alt="homeImageAlt" alt="Fachada do prédio Senac Londrina Centro" id="main-image" class="zoomable-img">
+                        <div class="zoom-controls">
+                            <button type="button" class="zoom-action-btn" data-zoom="1.2" data-i18n="zoomIn" data-i18n-aria="zoomInAria" aria-label="Ampliar imagem">Ampliar</button>
+                            <button type="button" class="zoom-action-btn" data-zoom="0.8" data-i18n="zoomOut" data-i18n-aria="zoomOutAria" aria-label="Reduzir imagem">Reduzir</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- MAPA -->
+                <section id="mapa" class="screen" data-i18n-aria="mapSectionAria" aria-label="Mapa da unidade">
+                    <h2 data-i18n="mapTitle">Mapa da Unidade</h2>
+                    <p data-i18n="mapSubtitle">Selecione um andar para mais detalhes.</p>
+                    <div class="floor-grid">
+                        <button type="button" class="location-card" data-target="terreo" data-i18n="floorTerreo">Térreo</button>
+                        <button type="button" class="location-card" data-target="andar1" data-i18n="floor1">1º Andar</button>
+                        <button type="button" class="location-card" data-target="andar2" data-i18n="floor2">2º Andar</button>
+                        <button type="button" class="location-card" data-target="andar3" data-i18n="floor3">3º Andar</button>
+                    </div>
+
+                    <div id="location-hint" class="location-hint" aria-live="polite" data-i18n="mapHintDefault">
+                        Escolha um andar para ver onde encontrar recepção, salas e apoio.
+                    </div>
+                </section>
+
+                <!-- TÉRREO -->
+                <section id="terreo" class="screen" data-i18n-aria="floorTerreo" aria-label="Térreo">
+                    <h2 data-i18n="floorTerreo">Térreo</h2>
+                    <p data-i18n="terreoSubtitle">Você está no Térreo, aonde deseja ir?</p>
+                    <div class="location-options">
+                        <button type="button" class="location-card" data-location="entrada-principal" data-i18n="loc_entrada_principal">Entrada Principal</button>
+                        <button type="button" class="location-card" data-location="central-informacoes" data-i18n="loc_central_informacoes">Central de Informações e Matrículas</button>
+                        <button type="button" class="location-card" data-location="espaco-convivencia" data-i18n="loc_espaco_convivencia">Espaço de Convivência</button>
+                        <button type="button" class="location-card" data-location="cantina" data-i18n="loc_cantina">Cantina / Refeitório</button>
+                        <button type="button" class="location-card" data-location="biblioteca" data-i18n="loc_biblioteca">Biblioteca</button>
+                        <button type="button" class="location-card" data-location="sanitarios-terreo" data-i18n="loc_sanitarios_terreo">Sanitários (Fem / Masc / Acessível)</button>
+                        <button type="button" class="location-card" data-location="salao-beleza" data-i18n="loc_salao_beleza">Salão de Beleza Escola (Salas 1 a 3)</button>
+                        <button type="button" class="location-card" data-location="laboratorio-optica" data-i18n="loc_laboratorio_optica">Ambiente Pedagógico de Óptica (Sala 4)</button>
+                        <button type="button" class="location-card" data-location="cozinha-pedagogica" data-i18n="loc_cozinha_pedagogica">Cozinha Pedagógica (Sala 5)</button>
+                        <button type="button" class="location-card" data-location="sala-reunioes" data-i18n="loc_sala_reunioes">Sala de Reuniões</button>
+                        <button type="button" class="location-card" data-location="estacionamento-inferior" data-i18n="loc_estacionamento_inferior">Estacionamento Inferior</button>
+                        <button type="button" class="location-card" data-location="estacionamento-superior" data-i18n="loc_estacionamento_superior">Estacionamento Superior</button>
+                    </div>
+
+                    <div class="video-row">
+                        <button type="button" class="location-card video-launch-btn" data-location="video-terreo" data-i18n="watchVideoTerreo">Assistir Vídeo MP4 do Térreo</button>
+                    </div>
+
+                    <button type="button" class="secondary-btn" data-target="mapa" data-i18n="backToMap">Voltar ao Mapa</button>
+                </section>
+
+                <!-- 1º ANDAR -->
+                <section id="andar1" class="screen" data-i18n-aria="floor1" aria-label="1º Andar">
+                    <h2 data-i18n="floor1">1º Andar</h2>
+                    <p data-i18n="andar1Subtitle">Ambientes Pedagógicos de Informática (Salas 6 a 10), Núcleo de Apoio Discente e Elevador.</p>
+                    <div class="location-options">
+                        <button type="button" class="location-card" data-location="andar1-sala-6" data-i18n="loc_andar1_sala6">Sala 6 - Informática / Hardware</button>
+                        <button type="button" class="location-card" data-location="andar1-sala-7" data-i18n="loc_andar1_sala7">Sala 7 - Informática</button>
+                        <button type="button" class="location-card" data-location="andar1-sala-8" data-i18n="loc_andar1_sala8">Sala 8 - Informática</button>
+                        <button type="button" class="location-card" data-location="andar1-salas-9-10" data-i18n="loc_andar1_salas9_10">Salas 9 e 10 - Informática</button>
+                        <button type="button" class="location-card" data-location="andar1-apoio-discente" data-i18n="loc_andar1_apoio">Núcleo de Apoio Discente</button>
+                        <button type="button" class="location-card" data-location="andar1-elevador-escadas" data-i18n="loc_andar1_elevador">Elevador e Escadas (1º Andar)</button>
+                    </div>
+
+                    <div class="video-row">
+                        <button type="button" class="location-card video-launch-btn" data-location="video-andar1" data-i18n="watchVideoAndar1">Assistir Vídeo MP4 do 1º Andar</button>
+                    </div>
+
+                    <button type="button" class="secondary-btn" data-target="mapa" data-i18n="backToMap">Voltar ao Mapa</button>
+                </section>
+
+                <!-- 2º ANDAR -->
+                <section id="andar2" class="screen" data-i18n-aria="floor2" aria-label="2º Andar">
+                    <h2 data-i18n="floor2">2º Andar</h2>
+                    <p data-i18n="andar2Subtitle">Ambientes Pedagógicos (Salas 11 a 15), Coordenação de Cursos, Bebedouros e Sanitários.</p>
+                    <div class="location-options">
+                        <button type="button" class="location-card" data-location="andar2-sinalizacao" data-i18n="loc_andar2_sinalizacao">Sinalização e Acesso (2º Andar)</button>
+                        <button type="button" class="location-card" data-location="andar2-coordenacao" data-i18n="loc_andar2_coordenacao">Coordenação de Cursos (2º Andar)</button>
+                        <button type="button" class="location-card" data-location="andar2-salas-11-12" data-i18n="loc_andar2_salas11_12">Salas 11 e 12 - Ambientes Pedagógicos</button>
+                        <button type="button" class="location-card" data-location="andar2-salas-13-14" data-i18n="loc_andar2_salas13_14">Salas 13 e 14 - Ambientes Pedagógicos</button>
+                        <button type="button" class="location-card" data-location="andar2-sala-15" data-i18n="loc_andar2_sala15">Sala 15 - Ambiente Pedagógico de Estética</button>
+                    </div>
+
+                    <div class="video-row">
+                        <button type="button" class="location-card video-launch-btn" data-location="video-andar2" data-i18n="watchVideoAndar2">Assistir Vídeo MP4 do 2º Andar</button>
+                    </div>
+
+                    <button type="button" class="secondary-btn" data-target="mapa" data-i18n="backToMap">Voltar ao Mapa</button>
+                </section>
+
+                <!-- 3º ANDAR -->
+                <section id="andar3" class="screen" data-i18n-aria="floor3" aria-label="3º Andar">
+                    <h2 data-i18n="floor3">3º Andar</h2>
+                    <p data-i18n="andar3Subtitle">Ambientes Pedagógicos (Salas 16 e 17), Auditório, Coordenação de Cursos e Elevador.</p>
+                    <div class="location-options">
+                        <button type="button" class="location-card" data-location="andar3-auditorio" data-i18n="loc_andar3_auditorio">Auditório (120 lugares)</button>
+                        <button type="button" class="location-card" data-location="andar3-sala-17" data-i18n="loc_andar3_sala17">Sala 17 - Ambiente Pedagógico</button>
+                        <button type="button" class="location-card" data-location="andar3-coordenacao" data-i18n="loc_andar3_coordenacao">Coordenação de Cursos (3º Andar)</button>
+                        <button type="button" class="location-card" data-location="andar3-elevador" data-i18n="loc_andar3_elevador">Elevador e Acesso (3º Andar)</button>
+                    </div>
+
+                    <div class="video-row">
+                        <button type="button" class="location-card video-launch-btn" data-location="video-andar3" data-i18n="watchVideoAndar3">Assistir Vídeo MP4 do 3º Andar</button>
+                    </div>
+
+                    <button type="button" class="secondary-btn" data-target="mapa" data-i18n="backToMap">Voltar ao Mapa</button>
+                </section>
+
+                <!-- DETALHES / VÍDEOS E IMAGENS -->
+                <section id="video" class="screen" data-i18n-aria="videoSectionAria" aria-label="Informações do Local selecionado">
+                    <h2 id="video-titulo-local" data-i18n="mediaDefaultTitle">Vídeos e Imagens</h2>
+                    <p id="video-subtitulo-local" data-i18n="mediaDefaultSubtitle">Siga as instruções nas imagens ou no vídeo para chegar ao seu destino.</p>
+
+                    <div class="media-gallery">
+                        <div class="media-item" id="video-thumb-container">
+                            <div class="section-image-wrapper zoomable-container">
+                                <img id="video-thumb" class="image-player zoomable-img" src="assets/images/terreo/entrada-fachada.webp" alt="Miniatura do local">
+                                <div class="zoom-controls">
+                                    <button type="button" class="zoom-action-btn" data-zoom="1.2" data-i18n="zoomIn" data-i18n-aria="zoomInAria" aria-label="Ampliar imagem">Ampliar</button>
+                                    <button type="button" class="zoom-action-btn" data-zoom="0.8" data-i18n="zoomOut" data-i18n-aria="zoomOutAria" aria-label="Reduzir imagem">Reduzir</button>
+                                </div>
+                            </div>
+                            <p id="video-desc" data-i18n="mediaNavigation">Navegação</p>
+                        </div>
+
+                        <div class="media-item media-video-item">
+                            <!-- O conteúdo de vídeo ou imagens com ampliar/minimizar será injetado aqui pelo JS -->
+                        </div>
+                    </div>
+                    <button type="button" class="secondary-btn" id="btn-voltar-andar" style="margin-top: 20px;" data-i18n="backToPrevFloor">Voltar à tela anterior</button>
+                </section>
+            </main>
+
+            <footer class="footer">
+                <p data-i18n="footerRf4">RF4: Compatível com WiFi, 4G, 5G e LTE</p>
+                <p data-i18n="footerRf5">RF5: Funcionamento em Rede Local/localhost</p>
+            </footer>
+        </div>
+    </div>
+
+    <!-- MODAL DE IMAGEM (LIGHTBOX) -->
+    <div id="image-modal" class="image-modal" role="dialog" aria-modal="true" aria-hidden="true" data-i18n-aria="modalAria" aria-label="Visualização ampliada da imagem">
+        <button type="button" class="close-modal" id="close-modal" data-i18n-aria="closeModalAria" aria-label="Fechar imagem">&times;</button>
+        <div class="modal-image-stage">
+            <img class="modal-content" id="expanded-image" alt="Imagem expandida">
+        </div>
+        <div class="modal-zoom-controls">
+            <button type="button" id="modal-zoom-in" data-i18n="zoomIn" data-i18n-aria="zoomInAria" aria-label="Ampliar imagem">Ampliar</button>
+            <button type="button" id="modal-zoom-reset" data-i18n="zoomReset" data-i18n-aria="zoomResetAria" aria-label="Redefinir zoom">Redefinir</button>
+            <button type="button" id="modal-zoom-out" data-i18n="zoomOut" data-i18n-aria="zoomOutAria" aria-label="Reduzir imagem">Reduzir</button>
+        </div>
+    </div>
+
+    <div id="talkback-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+    <script src="script.js"></script>
+</body>
+</html>
